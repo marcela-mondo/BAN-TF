@@ -42,18 +42,8 @@ Projeto de banco de dados para uma rede social voltada ao cinema, na qual usuár
 | `e-mail` | Texto | 50 | – | E-mail do usuário |
 | `biografia` | Texto | 100 | Opcional | Biografia no perfil |
 | `data_cadastro` | Data | – | – | Data de criação do perfil |
-
-#### Básico
-
-| Atributo | Domínio | Tamanho | Restrição | Descrição |
-|---|---|---|---|---|
-| `ID_usuario` | Booleano | – | Chave primária/estrangeira | Usuário do tipo Básico (referencia Usuários) |
-
-#### Premium
-
-| Atributo | Domínio | Tamanho | Restrição | Descrição |
-|---|---|---|---|---|
-| `ID_usuario` | Booleano | – | Chave primária/estrangeira | Usuário do tipo Premium (referencia Usuários) |
+| `Básico` | Booleano | – | Chave primária/estrangeira | Usuário do tipo Básico (referencia Usuários) |
+| `Premium` | Booleano | – | Chave primária/estrangeira | Usuário do tipo Premium (referencia Usuários) |
 
 #### Filmes
 
