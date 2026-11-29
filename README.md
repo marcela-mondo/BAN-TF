@@ -14,7 +14,7 @@ Projeto de banco de dados para uma rede social voltada ao cinema, na qual usuár
 
 ## 1. Esquema conceitual (EER)
 
-<img width="1244" height="778" alt="BanModelo" (modelagem_conceitual_filmes.png) />
+<img src="modelagem_conceitual_filmes.png" alt="BanModelo" width="1244" height="778" />
 
 ### Restrições de integridade (RI)
 
