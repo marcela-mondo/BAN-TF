@@ -18,7 +18,7 @@ Projeto de banco de dados para uma rede social voltada ao cinema, na qual usuár
 
 ### Restrições de integridade (RI)
 
-| Nº | Restrição / observação |
+| Nº | Restrição |
 |---|---|
 | RI1 | O `username` do usuário deve ser único. |
 | RI2 | A `nota` da avaliação deve estar entre 1 e 5. |
