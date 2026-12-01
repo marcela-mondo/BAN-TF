@@ -133,3 +133,8 @@ Projeto de banco de dados para uma rede social voltada ao cinema, na qual usuár
 | Filmes | Elenco | Pessoas | (0,N) / (0,N) | Um filme pode ter vários atores; uma pessoa pode atuar em vários filmes. |
 
 ---
+
+## 4. Vídeo de demonstração
+
+Link:
+
