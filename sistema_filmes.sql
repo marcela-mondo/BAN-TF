@@ -1,11 +1,10 @@
-DROP TABLE IF EXISTS comentarios, avaliacoes, direcao, roteiro, elenco,
-                     categorizacao, generos, pessoas, filmes, usuarios CASCADE;
+DROP TABLE IF EXISTS comentarios, avaliacoes, direcao, roteiro, elenco, categorizacao, generos, pessoas, filmes, usuarios CASCADE;
 
 CREATE TABLE usuarios (
 	email VARCHAR(50) NOT NULL UNIQUE, 
     id_usuario SERIAL,
-    username VARCHAR(20) NOT NULL UNIQUE,
-    nome_exibicao VARCHAR(20) NOT NULL,
+    username VARCHAR(30) NOT NULL UNIQUE,
+    nome_exibicao VARCHAR(100) NOT NULL,
     biografia VARCHAR(100), 
     data_cadastro DATE NOT NULL,
 	basico BOOLEAN NOT NULL DEFAULT TRUE,
@@ -93,3 +92,8 @@ CREATE TABLE categorizacao (
     FOREIGN KEY (id_filme) REFERENCES filmes(id_filme) ON DELETE CASCADE,
     FOREIGN KEY (id_genero) REFERENCES generos(id_genero) ON DELETE CASCADE
 );
+
+select * from usuarios;
+select * from avaliacoes;
+select * from filmes;
+select * from comentarios;
