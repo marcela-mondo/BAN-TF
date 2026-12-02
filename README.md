@@ -12,6 +12,8 @@ Projeto de banco de dados para uma rede social voltada ao cinema, na qual usuár
 
 **Comentários.** As avaliações podem ser comentadas pelos usuários. Cada comentário contém um texto e a data em que foi postado, pertence a uma única avaliação e é escrito por um único usuário. Uma avaliação pode ter vários comentários ou nenhum.
 
+**Gêneros**. Identificados pelo seu nome, os gêneros categorizam o catálogo, podendo estar associados a nenhum ou a vários filmes.
+
 ## 1. Esquema conceitual (EER)
 
 <img src="modelagem_conceitual_filmes_vf.png" alt="BanModelo" width="1244" height="778" />
@@ -127,7 +129,7 @@ Projeto de banco de dados para uma rede social voltada ao cinema, na qual usuár
 | Usuários | Avaliação | Filmes | (0,N) / (0,N) | Um usuário pode avaliar nenhum ou vários filmes; um filme pode ser avaliado por nenhum ou vários usuários. |
 | Avaliações | Recebem | Comentários | (1,1) / (0,N) | Um comentário pertence a uma única avaliação; uma avaliação pode ter nenhum ou vários comentários. |
 | Usuários | Autoria | Comentários | (1,1) / (0,N) | Um comentário é escrito por um único usuário; um usuário pode escrever nenhum ou vários comentários. |
-| Filmes | Categorização | Gêneros | (1,N) / (0,N) | Um filme tem um ou vários gêneros; um gênero pode estar em vários filmes. |
+| Filmes | Categorização | Gêneros | (0,N) / (1,N) | Um filme tem um ou vários gêneros; um gênero pode estar em vários filmes. |
 | Filmes | Direção | Pessoas | (0,N) / (0,N) | Um filme pode ter várias pessoas na direção; uma pessoa pode dirigir vários filmes. |
 | Filmes | Roteiro | Pessoas | (0,N) / (0,N) | Um filme pode ter vários roteiristas; uma pessoa pode roteirizar vários filmes. |
 | Filmes | Elenco | Pessoas | (0,N) / (0,N) | Um filme pode ter vários atores; uma pessoa pode atuar em vários filmes. |
